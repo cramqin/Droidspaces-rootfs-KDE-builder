@@ -227,6 +227,7 @@ jobs:
           name: anland-pkgs-${{ matrix.target }}
           path: ${{ steps.target.outputs.dest }}
           if-no-files-found: error
+          retention-days: 7
 
   commit:
     name: 提交更新
